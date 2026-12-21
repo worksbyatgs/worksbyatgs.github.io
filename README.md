@@ -1,14 +1,8 @@
 # Bambam: Line of Sight — Self-Assessment
 
-> I go by Annie. Pleased to make your acquaintance. I am a technician, software engineer, and an aspiring electrical engineer.
+> I go by Annie. Pleased to make your acquaintance. I am a technician, software engineer, and an aspiring electrical engineer. I always had a knack for engineering; I really can't tell anyone where that inspiration derives from. Throughout my career, though, I aspire to create something revolutionary and teach those in my world how to self-actualize; a mentee mentoring the mentor—that’s part of the person I want to be—simply because learning is a fleeting experience. My core traits are compassion, curiosity, and critical thinking. These guiding values inspire me to magnify women's roles within the STEM culture as I find my place in a reputable company. On slower days, you can find me at my most introspective, reflecting, learning, and gracefully refining my approach to both work and life. The world constantly needs innovation, and I embark on a lifelong journey to improve it. This journey is like a giant mountain that I must climb; I remain motivated—scaling, spiraling—because of the incredible experience that awaits me at the top—the view of what I accomplished and the lessons I can share with others.
 
-> I always had a knack for engineering; I really can't tell anyone where that inspiration derives from. Throughout my career, though, I aspire to create something revolutionary and teach those in my world how to self-actualize; a mentee mentoring the mentor—that’s part of the person I want to be—simply because learning is a fleeting experience.
-
-> My core traits are compassion, curiosity, and critical thinking. These guiding values inspire me to magnify women's roles within the STEM culture as I find my place in a reputable company. On slower days, you can find me at my most introspective, reflecting, learning, and gracefully refining my approach to both work and life.
-
-> The world constantly needs innovation, and I embark on a lifelong journey to improve it. This journey is like a giant mountain that I must climb; I remain motivated—scaling, spiraling—because of the incredible experience that awaits me at the top—the view of what I accomplished and the lessons I can share with others.
-
-> Now, I present to you...
+Now, I present to you...
 
 - **Engine & Stack:** Unreal Engine (`*.Build.cs` module setup), C++ / Blueprints, Node.js, Express, MongoDB
 - ** Narratives and Code Review:** (hosted on YouTube)
