@@ -44,7 +44,7 @@ View my narratives below:
 
 #### Challenges & Growth Areas
 
-- **Fully Automated Cross-Boundary Synchronization:** Maintainin/g Express/MongoDB schemas in lockstep required stricter contract checks than single-process prototyping.
+- **Fully Automated Cross-Boundary Synchronization:** Maintaining Express/MongoDB schemas in lockstep required stricter contract checks than single-process prototyping.
 
 #### Next Milestones
 
