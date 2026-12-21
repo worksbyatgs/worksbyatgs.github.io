@@ -15,7 +15,7 @@
 
 Over the course of this project, I designed, implemented, and iterated on an Unreal Engine game backed by a custom REST API.
 
-[Click me to view my original artifact]
+[Click me to view my original artifact](https://github.com/worksbyatgs/GAM207-/tree/FinalBranch)
 
 [ Now click me to view my code review ](https://youtu.be/yTCHrHayBB4)
 
@@ -24,7 +24,8 @@ View my narratives below:
 - [Enhancement Three (Word Document)](./4-2%20Milestone%20Three%20-%20Gibson%20-%20CAPSTONE.docx)
 - [Enhancement Four (Word Document)](./5-2%20Milestone%20Four%20-%20Gibson%20-%20CAPSTONE.docx)
 
-[ Finally, click me to view my final enhanced artifact ]
+[ Finally, click me to view my final enhanced artifact ](https://github.com/worksbyatgs/GAM207-/tree/main)
+
 
 #### Core Technical Accomplishments
 
@@ -48,3 +49,5 @@ View my narratives below:
 #### Next Milestones
 
 - Add schema validation, rate limiting, and structured error codes on the score and progression API.
+
+Thanks for reading!
