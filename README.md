@@ -16,9 +16,9 @@
 Over the course of this project, I designed, implemented, and iterated on an Unreal Engine game backed by a custom REST API.
 
 View my narratives below:
-- [Enhancement Two (Word Document)](./docs/Your-File-Name.docx)
-- [Enhancement Two (Word Document)](./docs/Your-File-Name.docx)
-- [Enhancement Two (Word Document)](./docs/Your-File-Name.docx)
+- [Enhancement Two (Word Document)](3-2 Milestone Two - Gibson - CAPSTONE.docx)
+- [Enhancement Three (Word Document)](4-2 Milestone Three - Gibson - CAPSTONE.docx)
+- [Enhancement Four (Word Document)](5-2 Milestone Four - Gibson - CAPSTONE.docx)
 
 #### Core Technical Accomplishments
 
