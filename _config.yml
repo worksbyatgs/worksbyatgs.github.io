@@ -1,4 +1,5 @@
 remote_theme: pages-themes/modernist@v0.2.0
-theme: jekyll-theme-minimal
+plugins:
+- jekyll-remote-theme
 title: The Professional Work of Annie Taini Gibson Sanchez
 description: A culmination of three years of code, experimentation, and continuous refinement. 
