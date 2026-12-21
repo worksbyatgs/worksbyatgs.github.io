@@ -15,6 +15,11 @@
 
 Over the course of this project, I designed, implemented, and iterated on an Unreal Engine game backed by a custom REST API.
 
+View my narratives below:
+- [Enhancement Two (Word Document)](./docs/Your-File-Name.docx)
+- [Enhancement Two (Word Document)](./docs/Your-File-Name.docx)
+- [Enhancement Two (Word Document)](./docs/Your-File-Name.docx)
+
 #### Core Technical Accomplishments
 
 - **Engine & Gameplay Systems:** Built and refined core mechanics (including line-of-sight/visibility logic and player feedback loops), organizing C++ modules and dependencies so gameplay code stays decoupled from transport details.
