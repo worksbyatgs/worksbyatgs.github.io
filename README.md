@@ -15,10 +15,16 @@
 
 Over the course of this project, I designed, implemented, and iterated on an Unreal Engine game backed by a custom REST API.
 
+[Click me to view my original artifact]
+
+[ Now click me to view my code review ](https://youtu.be/yTCHrHayBB4)
+
 View my narratives below:
-- [Enhancement Two (Word Document)](3-2 Milestone Two - Gibson - CAPSTONE.docx)
-- [Enhancement Three (Word Document)](4-2 Milestone Three - Gibson - CAPSTONE.docx)
-- [Enhancement Four (Word Document)](5-2 Milestone Four - Gibson - CAPSTONE.docx)
+- [Enhancement Two (Word Document)](./3-2%20Milestone%20Two%20-%20Gibson%20-%20CAPSTONE.docx)
+- [Enhancement Three (Word Document)](./4-2%20Milestone%20Three%20-%20Gibson%20-%20CAPSTONE.docx)
+- [Enhancement Four (Word Document)](./5-2%20Milestone%20Four%20-%20Gibson%20-%20CAPSTONE.docx)
+
+[ Finally, click me to view my final enhanced artifact ]
 
 #### Core Technical Accomplishments
 
