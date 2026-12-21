@@ -7,7 +7,7 @@
 ## Bambam: Line of Sight
 
 - **Engine & Stack:** Unreal Engine (`*.Build.cs` module setup), C++ / Blueprints, Node.js, Express, MongoDB
-- ** Narratives and Code Review:** (hosted on YouTube)
+- **Narratives and Code Review:** (hosted on YouTube)
 
 ---
 
